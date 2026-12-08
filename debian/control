@@ -7,7 +7,6 @@ Standards-Version: 4.7.0
 Build-Depends:
  cmake,
  debhelper-compat (= 13),
- dh-buildinfo,
  doxygen <!nodoc>,
  libboost-dev,
  libdraco-dev,
